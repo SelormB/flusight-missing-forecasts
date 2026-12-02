@@ -1,0 +1,12 @@
+# conda env create -p /projects/$USER/flusight/envs/flu -f environment.yml
+name: flu
+channels: [conda-forge, pytorch, nvidia]
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - pyarrow
+  - statsmodels
+  - matplotlib
+  - pytorch
+  - pytorch-cuda=12.1

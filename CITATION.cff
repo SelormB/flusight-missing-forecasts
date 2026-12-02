@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Missing forecasts and surge-time interval rescaling in the CDC FluSight, COVID-19 and RSV forecast hubs"
+type: software
+authors:
+  - family-names: Buaka
+    given-names: Selorm
+    affiliation: "University of Northern Colorado"
+    orcid: "https://orcid.org/0009-0005-3991-4859"
+repository-code: "https://github.com/SelormB/flusight-missing-forecasts"
+date-released: 2026-12-02
+keywords:
+  - infectious disease forecasting
+  - ensemble forecasts
+  - missing data
+  - weighted interval score
+  - calibration
+  - FluSight
+  - GPU computing

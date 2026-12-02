@@ -1,0 +1,7 @@
+set,models,rounds,cells,submitted_pct,median_rounds_per_model
+all team models,126,95,11970,30.969089390142024,24.0
+designated (ensemble-eligible),87,95,8265,33.76890502117362,27.0
+"season 2023-24, all team models",126,31,3906,23.93753200204813,0.0
+"season 2024-25, all team models",126,28,3528,30.243764172335602,0.0
+"season 2025-26, all team models",126,29,3654,34.646962233169134,0.0
+"season 2026-27, all team models",126,7,882,49.77324263038549,3.0
