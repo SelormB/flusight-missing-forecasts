@@ -369,7 +369,7 @@ The seed is fixed at 100 for the bootstrap.
 
 Citation metadata are in [`CITATION.cff`](CITATION.cff).
 
-> Buaka, S. (2026). *Missing forecasts and surge-time interval rescaling in the CDC FluSight, COVID-19 and RSV forecast hubs* [Computer software]. https://github.com/SelormB/flusight-missing-forecasts
+> Buaka, S. (2026). *Missing forecasts and surge-time interval rescaling in the CDC FluSight, COVID-19 and RSV forecast hubs* [Computer software]. https://github.com/SelormBuaka/flusight-missing-forecasts
 
 ---
 
